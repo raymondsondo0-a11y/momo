@@ -8,12 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Deploy website to hosting
+      - name: Deploy to InfinityFree hosting
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: maureen.kesug.com
+          server: ftpupload.net
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: /htdocs/
-          protocol: ftps
+          protocol: ftp
           dangerous-clean-slate: false
